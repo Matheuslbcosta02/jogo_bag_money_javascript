@@ -1,0 +1,93 @@
+@charset "UTF-8";
+
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: lightgray;
+        }
+
+        header{
+            background-color: black;
+            color: rgb(255, 204, 0);
+            text-align: center;
+            padding: 3px;
+            
+        }
+
+        main{
+            
+            width: 100%;
+            flex: 1; /*vai ocupar todo o espaço entre header e footer, assim main cresce automaticamente e footer fica colado no final*/
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+        }
+        div.pai{
+            flex: 1;
+            width: 100%;
+            border: 1px dashed blue;
+            margin-top: 7px;
+            margin-bottom: 7px;
+            position: relative;
+        }
+        div.filho>img.dinheiro{
+            height: auto;
+            width: 20vw;
+            max-width: 250px;
+            min-width: 70px;
+            position: absolute;
+            cursor: pointer;
+        }
+        div.acabou-jogo{
+            flex: 1;
+            background-color: black;
+            display: none;
+            color: white;
+            text-align: center;
+            padding: 50px;
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        footer{
+            background-color: rgb(255, 204, 0);
+            text-align: center;
+            text-shadow: 0px 0px 2px rgba(0, 0, 0, 0.331);
+            font-weight: 400;
+            font-size: 18px;
+            
+        }
+
+        @media screen and (max-width: 480px) {
+            header h1{
+                font-size: 18px;
+            }
+            div.acabou-jogo{
+                font-size: 20px;
+                padding: 15px;
+            }
+            .dinheiro{
+                width: 30vw;
+            }
+            
+        }
+
+        @media screen and (max-width: 768px) {
+            header h1{
+                font-size: 22px;
+            }
+            div.acabou-jogo{
+                font-size: 26px;
+                padding: 30px;
+            }
+        }
+
+        
